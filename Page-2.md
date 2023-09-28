@@ -3,6 +3,6 @@ Welcome to the adityaa wiki!
 |si number|name|division|
 |----|---|----|
 |1|aditya|h|
-|2|abhishek|h|
+|2|abhishek|
 ## heading 2
 ### heading 3
